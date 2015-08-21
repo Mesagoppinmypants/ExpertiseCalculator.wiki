@@ -1,20 +1,32 @@
-##CheckLevel()
-The purpose of this function is to keep the "Required Level" in sync with the available points.
+## ClickFunctions()
+This controls all the functions that happen when a skill is clicked.
 
-##CheckBackgrounds()
+#### CheckLevel()
+Keeps the "Required Level" in sync with the available points.
 
-##CheckSkillRank()
+#### CheckBackgrounds()
+Checks what the background picture of the skill should look like.
 
-##CheckBackgroundsHover()
+## HoverFunctions()
+This controls all the functions that happen when a skill is hovered.
 
-##SkillDescriptionVisiblity()
+#### CheckSkillRank()
+This checks the current points spent into a skill and adds a gray effect to the skill preview panel.
 
-##SkillDescription()
+#### SkillDescriptionVisiblity()
+Checks when the skill preview panel should be visible.
 
-##CheckRequirements()
+#### SkillDescription()
+This syncs the skill preview description information with the current hovered skill.
 
-##HideSecondRankRow()
+#### CheckRequirements()
+This helps determine if the requirements on the skill preview panel should be red or white depending on the spent skill points.
 
-##SkillHoverCheck()
+#### HideSecondRankRow()
+This hides the second modifier row on the skill preview panel for skills that don't need a second modifier row.
 
-##SkillMakeCheck()
+#### SkillHoverCheck()
+You don't really need to worry about this as it really isn't implemented.
+
+#### SkillMakeCheck()
+You don't really need to worry about this as it really isn't implemented.
