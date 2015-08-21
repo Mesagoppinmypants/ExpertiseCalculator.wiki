@@ -19,9 +19,9 @@ private void NewFunction()
 ```
 
 ### Including If Statements With Functions
-#### If the button named "BigButton" is clicked, then the function NewFunction() would happen, which turns the label named "SkillText" to the color red.
+#### We made a new function and added a if statement to it. If the button named "BigButton" is clicked, then the function NewFunction() would happen, which turns the label named "SkillText" to the color red.
 ```sh
-private void CheckFont()
+private void CheckColor()
 {
     if (BigButton.Clicked == true)
     {
