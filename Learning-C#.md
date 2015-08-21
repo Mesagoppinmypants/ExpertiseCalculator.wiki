@@ -1,27 +1,30 @@
 C# is one of the easiest and most useful programming languages of all time. Here will be some explanations on how to code basic things C#.
 
-#### Claiming a New Function
+### Claiming a New Function
+#### This function that we made is called NewFunction.
 ```sh
-private void NewVoid()
+private void NewFunction()
 {
-    **Enter the Function Code Here**
+    
 }
 ```
 
-#### Adding Code to a Function
+### Adding Code to a Function
+#### This function turns the label named "SkillText" to the color red.
 ```sh
-private void NewVoid()
+private void NewFunction()
 {
-    SkillText.ForeColor = Color.Red; **This makes the SkillText font the color red.**
+    SkillText.ForeColor = Color.Red;
 }
 ```
 
-#### Including If Statements With Functions
+### Including If Statements With Functions
+#### If the button named "BigButton" is clicked, then the function NewFunction() would happen, which turns the label named "SkillText" to the color red.
 ```sh
 private void CheckFont()
 {
     if (BigButton.Clicked == true)
     {
-         NewVoid();
+         NewFunction();
     }
 }
