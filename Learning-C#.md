@@ -4,6 +4,14 @@ C# is one of the easiest and most useful programming languages of all time. Here
 ```sh
 private void NewVoid()
 {
-    *Enter the Function Code Here*
+    >Enter the Function Code Here
+}
+```
+
+#### Adding Code to a Function
+```sh
+private void NewVoid()
+{
+    SkillText.ForeColor = Color.Red; >This makes the SkillText font the color red.
 }
 ```
