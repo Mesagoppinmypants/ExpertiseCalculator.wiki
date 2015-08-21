@@ -15,3 +15,13 @@ private void NewVoid()
     SkillText.ForeColor = Color.Red; **This makes the SkillText font the color red.**
 }
 ```
+
+#### Including If Statements With Functions
+```sh
+private void CheckFont()
+{
+    if (BigButton.Clicked == true)
+    {
+         NewVoid();
+    }
+}
