@@ -1,0 +1,1 @@
+C# is one of the easiest and most useful programming languages of all time. Here will be some explanations on how to code basic things C#.
