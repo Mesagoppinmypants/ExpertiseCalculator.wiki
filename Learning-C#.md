@@ -4,6 +4,6 @@ C# is one of the easiest and most useful programming languages of all time. Here
 ```sh
 private void NewVoid()
 {
-    
+    *Enter the Function Code Here*
 }
 ```
